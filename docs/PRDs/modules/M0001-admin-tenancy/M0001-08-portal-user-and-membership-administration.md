@@ -153,7 +153,7 @@ failure detail that contains secrets.
 
 ### Verification Evidence
 
-This Work Unit shipped in [#14](https://github.com/silverstone-i/nap/pull/14)
+This Work Unit shipped in [#14](https://github.com/silverstone-i/nap_1/pull/14)
 ("Add portal-user and membership administration") without this PRD's status
 or evidence being updated at the time; this section closes that gap against
 the code and tests already merged, re-verified fresh rather than reconstructed

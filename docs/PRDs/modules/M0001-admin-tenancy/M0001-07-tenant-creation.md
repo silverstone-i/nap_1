@@ -131,7 +131,7 @@ request headers or secrets. Success advances the tenant-list cache revision.
 
 ### Verification Evidence
 
-Re-verified on 2026-09-28 against the code after the RBAC rewrite ([silverstone-i/nap#42](https://github.com/silverstone-i/nap/pull/42), [#43](https://github.com/silverstone-i/nap/pull/43), [#44](https://github.com/silverstone-i/nap/pull/44), and the capability-scoping branch): `npm run lint`, `npm run format:check`, `npm test` (530 API, 148 web), `npm run build`, and `npm run test:db:local` (231 tests) passed. Covering tests: `tenant-creation` (unit and integration). Creation requires `NAP::admin-tenancy::control::write` (R005).
+Re-verified on 2026-09-28 against the code after the RBAC rewrite ([silverstone-i/nap_1#42](https://github.com/silverstone-i/nap_1/pull/42), [#43](https://github.com/silverstone-i/nap_1/pull/43), [#44](https://github.com/silverstone-i/nap_1/pull/44), and the capability-scoping branch): `npm run lint`, `npm run format:check`, `npm test` (530 API, 148 web), `npm run build`, and `npm run test:db:local` (231 tests) passed. Covering tests: `tenant-creation` (unit and integration). Creation requires `NAP::admin-tenancy::control::write` (R005).
 
 The entries below predate the RBAC rewrite and are kept as history.
 

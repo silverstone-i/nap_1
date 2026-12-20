@@ -368,7 +368,7 @@ drafting.
 ## Verification Evidence
 
 Verified on 2026-11-02 in
-[silverstone-i/nap#88](https://github.com/silverstone-i/nap/pull/88).
+[silverstone-i/nap_1#88](https://github.com/silverstone-i/nap_1/pull/88).
 
 - `npm run lint`, `npm run format:check`, and `npm run build` pass.
   `npm test` passes: API unit 641, web 342, shared 25, toolchain 25.

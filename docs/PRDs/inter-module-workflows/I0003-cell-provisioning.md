@@ -272,7 +272,7 @@ public route.
 
 ## 14. Implementation Notes
 
-Implemented in [silverstone-i/nap#30](https://github.com/silverstone-i/nap/pull/30).
+Implemented in [silverstone-i/nap_1#30](https://github.com/silverstone-i/nap_1/pull/30).
 
 - Worker: `apps/api/src/application/provisioning/worker.js`; stages in
   `stages.js`; root tenant setup in `rootTenantSetup.js`. Drivers:
