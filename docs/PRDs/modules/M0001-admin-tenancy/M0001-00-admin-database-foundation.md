@@ -210,11 +210,11 @@ WU 12’s administrative event API.
 
 ### Verification Evidence
 
-Re-verified on 2026-09-28 against the code after the RBAC rewrite ([silverstone-i/nap#42](https://github.com/silverstone-i/nap/pull/42), [#43](https://github.com/silverstone-i/nap/pull/43), [#44](https://github.com/silverstone-i/nap/pull/44), and the capability-scoping branch): `npm run lint`, `npm run format:check`, `npm test` (530 API, 148 web), `npm run build`, and `npm run test:db:local` (231 tests) passed. Covering tests: `admin-foundation` (unit and integration), which checks the 13-table contract, triggers, grants, and model parity, and `revisioned-models`.
+Re-verified on 2026-09-28 against the code after the RBAC rewrite ([silverstone-i/nap_1#42](https://github.com/silverstone-i/nap_1/pull/42), [#43](https://github.com/silverstone-i/nap_1/pull/43), [#44](https://github.com/silverstone-i/nap_1/pull/44), and the capability-scoping branch): `npm run lint`, `npm run format:check`, `npm test` (530 API, 148 web), `npm run build`, and `npm run test:db:local` (231 tests) passed. Covering tests: `admin-foundation` (unit and integration), which checks the 13-table contract, triggers, grants, and model parity, and `revisioned-models`.
 
 The entries below predate the RBAC rewrite and are kept as history.
 
-Merged in [PR #3](https://github.com/silverstone-i/nap/pull/3) on 2026-09-19.
+Merged in [PR #3](https://github.com/silverstone-i/nap_1/pull/3) on 2026-09-19.
 
 Local validation on 2026-09-19: `npm run lint`, `npm run format:check`, `npm test`
 (70 tests), `npm run test:db` (14 PostgreSQL 18 tests), `npm run build`,

@@ -167,7 +167,7 @@ rather than `findOneBy([], ...)`: both produce the same query — no
 conditions means no `WHERE` clause — but every other `findOneBy` call in the
 codebase passes a plain object, and matching that convention was worth the
 one-character change (caught in review by
-[Copilot](https://github.com/silverstone-i/nap/pull/27#discussion_r4090231849)).
+[Copilot](https://github.com/silverstone-i/nap_1/pull/27#discussion_r4090231849)).
 
 ## 14. Outstanding Questions
 

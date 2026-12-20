@@ -246,7 +246,7 @@ None.
 ## Verification Evidence
 
 Verified on 2026-10-26 in
-[silverstone-i/nap#72](https://github.com/silverstone-i/nap/pull/72); its CI
+[silverstone-i/nap_1#72](https://github.com/silverstone-i/nap_1/pull/72); its CI
 checks (changelog, checks, roadmap) pass.
 
 - `npm run lint`, `npm run format:check`, and `npm run build` pass. `npm test`

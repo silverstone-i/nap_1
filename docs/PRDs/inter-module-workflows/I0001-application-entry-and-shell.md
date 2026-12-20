@@ -439,7 +439,7 @@ closed and must not reuse a prior user's, tenant's, or route's protected data.
 
 ## Verification Evidence
 
-Re-verified on 2026-09-28 against the code after the RBAC rewrite ([silverstone-i/nap#42](https://github.com/silverstone-i/nap/pull/42), [#43](https://github.com/silverstone-i/nap/pull/43), [#44](https://github.com/silverstone-i/nap/pull/44), and the capability-scoping branch): `npm run lint`, `npm run format:check`, `npm test` (530 API, 148 web), `npm run build`, and `npm run test:db:local` (231 tests) passed. Covering tests: `access-context`, `tenant-access`, `authentication`, and `session-management` (API unit and integration), and `App`, `LoginPage`, `deriveDestination`, `tenantManagementNav`, and `NavDrawer` (web). I0001-R003: a user with no selected tenant but eligible tenants lands on `/tenants`, management access included (`deriveDestination` and `App` tests).
+Re-verified on 2026-09-28 against the code after the RBAC rewrite ([silverstone-i/nap_1#42](https://github.com/silverstone-i/nap_1/pull/42), [#43](https://github.com/silverstone-i/nap_1/pull/43), [#44](https://github.com/silverstone-i/nap_1/pull/44), and the capability-scoping branch): `npm run lint`, `npm run format:check`, `npm test` (530 API, 148 web), `npm run build`, and `npm run test:db:local` (231 tests) passed. Covering tests: `access-context`, `tenant-access`, `authentication`, and `session-management` (API unit and integration), and `App`, `LoginPage`, `deriveDestination`, `tenantManagementNav`, and `NavDrawer` (web). I0001-R003: a user with no selected tenant but eligible tenants lands on `/tenants`, management access included (`deriveDestination` and `App` tests).
 
 The entries below predate the RBAC rewrite and are kept as history.
 
